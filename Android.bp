@@ -1,0 +1,38 @@
+// SPDX-License-Identifier: Apache-2.0
+
+android_app_import {
+    name: "OneSpotMessages",
+    apk: "OneSpotMessages.apk",
+    privileged: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    overrides: [
+        "messaging",
+        "Messaging",
+        "PrebuiltBugle",
+    ],
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+    required: [
+        "privapp_whitelist_com.onespot.messages",
+        "default_permissions_com.onespot.messages",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_com.onespot.messages",
+    system_ext_specific: true,
+    sub_dir: "permissions",
+    src: "privapp_whitelist_com.onespot.messages.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "default_permissions_com.onespot.messages",
+    system_ext_specific: true,
+    sub_dir: "default-permissions",
+    src: "default_permissions_com.onespot.messages.xml",
+    filename_from_src: true,
+}

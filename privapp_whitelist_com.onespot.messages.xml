@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <privapp-permissions package="com.onespot.messages">
+        <permission name="android.permission.SEND_RESPOND_VIA_MESSAGE" />
+        <permission name="android.permission.BROADCAST_SMS" />
+        <permission name="android.permission.BROADCAST_WAP_PUSH" />
+        <permission name="android.permission.SCHEDULE_EXACT_ALARM" />
+    </privapp-permissions>
+</permissions>
